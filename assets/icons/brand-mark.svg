@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo FI">
+  <!--
+    LOGO UTAMA — dipakai di navbar DAN sebagai favicon.
+    Cara ganti:
+    1) Ubah teks "FI" di bawah (font-size / huruf bisa disesuaikan).
+    2) Ubah warna background fill="#B04524" sesuai tema.
+    Cukup edit file ini -> kedua tempat ikut berubah.
+  -->
+  <rect width="64" height="64" rx="16" fill="#B04524"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing=".5" fill="#FFFFFF">FI</text>
+</svg>
